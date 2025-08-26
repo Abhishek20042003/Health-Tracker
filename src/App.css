@@ -1,0 +1,22 @@
+/*
+src/
+├── components/
+│   ├── AuthForm.jsx
+│   ├── Dashboard.jsx
+│   ├── EntryForm.jsx 
+│   ├── EntryList.jsx
+│   ├── Layout.jsx
+│   └── Chart.jsx
+├── hooks/
+│   └── useAuth.jsx
+├── mock/
+│   ├── mockEntries.js
+│   └── mockAuth.js
+├── pages/
+│   ├── DashboardPage.jsx
+│   ├── EntriesPage.jsx
+│   └── AuthPage.jsx
+├── App.jsx
+├── index.jsx
+└── tailwind.css
+*/
